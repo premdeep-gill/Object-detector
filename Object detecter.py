@@ -5,7 +5,7 @@ from ultralytics import YOLO
 model = YOLO("yolov8n_openvino_model/")
 
 cap = cv2.VideoCapture(0)
-duration = 9999999 # duration is 3 seconds
+duration = 20 # testing automaticaly turning off after set time
 camera_start_time = time.perf_counter()
 
 fps_list = []
